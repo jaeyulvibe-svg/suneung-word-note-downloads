@@ -1,4 +1,4 @@
-# 수능 영단어장 · Android
+# 이지 STUYDY · Android
 
 [최신 APK 다운로드](https://github.com/jaeyulvibe-svg/suneung-word-note-downloads/releases/latest/download/suneung-word-note.apk) · [이전 버전](https://github.com/jaeyulvibe-svg/suneung-word-note-downloads/releases)
 
